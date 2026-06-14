@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fujiwa Việt Nam - Nước Uống I-on Kiềm Cao Cấp Nhật Bản</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        fuji: {
+                            deep: '#0B4F93',   /* Xanh đại dương thương hiệu */
+                            bright: '#00A896', /* Xanh ngọc bích tươi mát */
+                            light: '#F4FAFB',  /* Nền xanh nước biển nhạt */
+                            accent: '#FF5A5F'  /* Đỏ cam rực rỡ tạo điểm nhấn */
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-hero {
+            background: linear-gradient(135deg, #F4FAFB 0%, #E8F5F7 100%);
+        }
+        .product-card:hover .product-img {
+            transform: scale(1.08);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <div class="bg-gradient-to-r from-fuji-deep via-blue-700 to-fuji-bright text-white text-xs py-2.5 px-4 text-center font-semibold tracking-wide shadow-sm">
+        🔥 Chào mừng đến với Đại Lý Ủy Quyền Fujiwa - Giao hàng nhanh chóng toàn quốc! Giảm sốc lên đến 5%!
+    </div>
+
+    <header class="bg-white/95 backdrop-blur-md shadow-sm sticky top-0 z-50 transition-all">
+        <div class="container mx-auto px-4 py-3.5 flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2 group">
+                <div class="bg-gradient-to-br from-fuji-deep to-fuji-bright p-2 rounded-xl text-white shadow-md group-hover:rotate-6 transition-transform">
+                    <i class="fa-solid fa-droplet text-xl"></i>
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-2xl font-black text-fuji-deep tracking-wider leading-none">FUJIWA</span>
+                    <span class="text-[10px] text-fuji-bright font-bold tracking-widest mt-0.5">VIETNAM</span>
+                </div>
+            </a>
+
+            <div class="hidden md:flex items-center w-1/3 bg-slate-100 rounded-full px-4 py-2 border border-slate-200 focus-within:border-fuji-bright focus-within:bg-white focus-within:ring-2 focus-within:ring-fuji-bright/20 transition-all">
+                <input type="text" placeholder="Tìm sản phẩm Fujiwa..." class="bg-transparent w-full focus:outline-none text-sm text-slate-700 placeholder-slate-400">
+                <i class="fa-solid fa-magnifying-glass text-slate-400"></i>
+            </div>
+
+            <nav class="hidden lg:flex space-x-7 font-semibold text-sm text-slate-600">
+                <a href="#" class="text-fuji-deep border-b-2 border-fuji-deep pb-1">Trang Chủ</a>
+                <a href="#" class="hover:text-fuji-bright transition-colors pb-1">Về Fujiwa</a>
+                <a href="#" class="hover:text-fuji-bright transition-colors pb-1">Nước I-on Kiềm</a>
+                <a href="#" class="hover:text-fuji-bright transition-colors pb-1">Sản Phẩm Khác</a>
+                <a href="#" class="hover:text-fuji-bright transition-colors pb-1">Liên Hệ</a>
+            </nav>
+
+            <div class="flex items-center space-x-5">
+                <a href="tel:19008462" class="hidden sm:flex items-center text-sm font-bold text-fuji-accent hover:opacity-90 transition-opacity">
+                    <div class="bg-red-50 text-fuji-accent p-2 rounded-full mr-2 animate-pulse">
+                        <i class="fa-solid fa-phone-volume"></i>
+                    </div>
+                    1900 8462
+                </a>
+                <div class="relative cursor-pointer bg-slate-100 hover:bg-fuji-light p-2.5 rounded-full text-slate-700 hover:text-fuji-deep transition-all shadow-sm">
+                    <i class="fa-solid fa-basket-shopping text-xl"></i>
+                    <span class="absolute -top-1 -right-1 bg-fuji-accent text-white rounded-full text-[10px] w-5 h-5 flex items-center justify-center font-black border-2 border-white shadow-sm">3</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="gradient-hero py-16 md:py-24 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-40 bg-[radial-gradient(#00A896_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center relative z-10">
+            <div class="space-y-6 text-center md:text-left">
+                <span class="inline-flex items-center gap-1.5 bg-fuji-bright/10 text-fuji-bright text-xs font-bold px-3 py-1.5 rounded-full border border-fuji-bright/20">
+                    <i class="fa-solid fa-shield-halved"></i> Công Nghệ Độc Quyền Nhật Bản
+                </span>
+                <h1 class="text-4xl md:text-6xl font-extrabold text-slate-900 leading-tight">
+                    Nước Uống I-on Kiềm <br>
+                    <span class="bg-gradient-to-r from-fuji-deep to-fuji-bright bg-clip-text text-transparent">Sức Khỏe Cho Mọi Nhà</span>
+                </h1>
+                <p class="text-slate-600 text-sm md:text-base max-w-lg leading-relaxed mx-auto md:mx-0">
+                    Sản xuất bằng thiết bị hiện đại từ Nhật Bản, giúp trung hòa axit dư thừa, thanh lọc độc tố, hỗ trợ hệ tiêu hóa khỏe mạnh và chống lão hóa tế bào hiệu quả mỗi ngày.
+                </p>
+                <div class="flex space-x-4 justify-center md:justify-start pt-2">
+                    <a href="#san-pham" class="bg-gradient-to-r from-fuji-deep to-blue-600 text-white px-8 py-3.5 rounded-xl font-bold hover:shadow-lg hover:shadow-fuji-deep/30 transition shadow-md">Mua ngay</a>
+                    <a href="#" class="bg-white text-slate-700 border border-slate-200 px-8 py-3.5 rounded-xl font-bold hover:bg-slate-50 transition shadow-sm">Tìm hiểu thêm</a>
+                </div>
+            </div>
+            <div class="flex justify-center relative">
+                <div class="absolute w-72 h-72 bg-fuji-bright/20 rounded-full blur-3xl -z-10 animate-pulse"></div>
+                <img src="https://images.unsplash.com/photo-1608885898957-a599fb18ec3f?auto=format&fit=crop&w=600&q=80" alt="Fujiwa Alkaline Water" class="w-3/4 md:w-2/3 object-contain drop-shadow-[0_25px_25px_rgba(11,79,147,0.25)] transform hover:rotate-2 transition-transform duration-500">
+            </div>
+        </div>
+    </section>
+
+    <section id="san-pham" class="container mx-auto px-4 py-16">
+        <div class="text-center max-w-xl mx-auto mb-12">
+            <h2 class="text-3xl font-black text-slate-900 mb-3 tracking-tight">Danh Sách Sản Phẩm Chính Hãng</h2>
+            <div class="h-1 w
